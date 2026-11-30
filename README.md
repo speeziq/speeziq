@@ -1,81 +1,52 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:4d4d4d&height=230&section=header&text=Speeziq&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Reverse%20Engineer%20%7C%20Security%20Researcher&descAlignY=70&descSize=20&descColor=cfcfcf" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1530,100:1e3a8a&height=230&section=header&text=Speeziq&fontSize=72&fontColor=d6def5&animation=fadeIn&fontAlignY=34&desc=DevSecOps%20Engineer&descAlignY=70&descSize=22&descColor=8f9cc4" width="100%" alt="header"/>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=760&lines=%3E+whoami+%3E%3E+Reverse+Engineer;%3E+Security+Researcher;%3E+Reverse+Engineering+%26+Binary+Analysis;%3E+C+%2F+C%2B%2B+%7C+Python+%7C+PHP;%3E+Think+like+an+attacker.+Defend+like+a+pro." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=8F9CC4&center=true&vCenter=true&width=760&lines=%3E+whoami+%3E%3E+DevSecOps+Engineer;%3E+Secure+CI%2FCD+%7C+Cloud+%7C+Containers;%3E+Shift+security+left.+Automate+everything." alt="Typing SVG" />
 </a>
-<br/><br/>
- 
-<img src="https://komarev.com/ghpvc/?username=speeziq&label=Profile%20Views&color=222222&style=for-the-badge&labelColor=000000" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/speeziq?style=for-the-badge&logo=github&color=222222&labelColor=000000" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/speeziq?style=for-the-badge&logo=github&color=222222&labelColor=000000" alt="Stars"/>
 </div>
 
 ---
- 
+
 <div align="center">
   <img src="assets/about.svg" width="620" alt="About"/>
 </div>
 <br/>
 <div align="center">
-<img src="https://img.shields.io/badge/C-222222?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-<img src="https://img.shields.io/badge/C%2B%2B-222222?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Python-222222?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PHP-222222?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-<img src="https://img.shields.io/badge/Bash-222222?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-<img src="https://img.shields.io/badge/Assembly-222222?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly"/>
+<img src="https://img.shields.io/badge/Docker-1e3a8a?style=for-the-badge&logo=docker&logoColor=d6def5&labelColor=0d1530" alt="Docker"/>
+<img src="https://img.shields.io/badge/Kubernetes-1e3a8a?style=for-the-badge&logo=kubernetes&logoColor=d6def5&labelColor=0d1530" alt="Kubernetes"/>
+<img src="https://img.shields.io/badge/Terraform-1e3a8a?style=for-the-badge&logo=terraform&logoColor=d6def5&labelColor=0d1530" alt="Terraform"/>
+<img src="https://img.shields.io/badge/Ansible-1e3a8a?style=for-the-badge&logo=ansible&logoColor=d6def5&labelColor=0d1530" alt="Ansible"/>
+<img src="https://img.shields.io/badge/Helm-1e3a8a?style=for-the-badge&logo=helm&logoColor=d6def5&labelColor=0d1530" alt="Helm"/>
 <br/>
-<img src="https://img.shields.io/badge/Kali_Linux-222222?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-<img src="https://img.shields.io/badge/Burp_Suite-222222?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
-<img src="https://img.shields.io/badge/Metasploit-222222?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit"/>
-<img src="https://img.shields.io/badge/Wireshark-222222?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
-<img src="https://img.shields.io/badge/Nmap-222222?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap"/>
-<img src="https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-1e3a8a?style=for-the-badge&logo=githubactions&logoColor=d6def5&labelColor=0d1530" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/GitLab_CI-1e3a8a?style=for-the-badge&logo=gitlab&logoColor=d6def5&labelColor=0d1530" alt="GitLab CI"/>
+<img src="https://img.shields.io/badge/Jenkins-1e3a8a?style=for-the-badge&logo=jenkins&logoColor=d6def5&labelColor=0d1530" alt="Jenkins"/>
+<img src="https://img.shields.io/badge/ArgoCD-1e3a8a?style=for-the-badge&logo=argo&logoColor=d6def5&labelColor=0d1530" alt="ArgoCD"/>
+<img src="https://img.shields.io/badge/Git-1e3a8a?style=for-the-badge&logo=git&logoColor=d6def5&labelColor=0d1530" alt="Git"/>
 <br/>
-<img src="https://img.shields.io/badge/Ghidra-222222?style=for-the-badge" alt="Ghidra"/>
-<img src="https://img.shields.io/badge/IDA_Pro-222222?style=for-the-badge" alt="IDA Pro"/>
-<img src="https://img.shields.io/badge/GDB-222222?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB"/>
-<img src="https://img.shields.io/badge/x64dbg-222222?style=for-the-badge" alt="x64dbg"/>
-<img src="https://img.shields.io/badge/Radare2-222222?style=for-the-badge" alt="Radare2"/>
-<br/><br/>
- 
-<img src="assets/skills.svg" width="620" alt="Core Expertise"/>
-</div>
+<img src="https://img.shields.io/badge/Trivy-1e3a8a?style=for-the-badge&logo=aquasecurity&logoColor=d6def5&labelColor=0d1530" alt="Trivy"/>
+<img src="https://img.shields.io/badge/SonarQube-1e3a8a?style=for-the-badge&logo=sonarqube&logoColor=d6def5&labelColor=0d1530" alt="SonarQube"/>
+<img src="https://img.shields.io/badge/HashiCorp_Vault-1e3a8a?style=for-the-badge&logo=vault&logoColor=d6def5&labelColor=0d1530" alt="HashiCorp Vault"/>
+<img src="https://img.shields.io/badge/OWASP_ZAP-1e3a8a?style=for-the-badge&logo=owasp&logoColor=d6def5&labelColor=0d1530" alt="OWASP ZAP"/>
+<img src="https://img.shields.io/badge/Prometheus-1e3a8a?style=for-the-badge&logo=prometheus&logoColor=d6def5&labelColor=0d1530" alt="Prometheus"/>
+<img src="https://img.shields.io/badge/Grafana-1e3a8a?style=for-the-badge&logo=grafana&logoColor=d6def5&labelColor=0d1530" alt="Grafana"/>
 <br/>
-<div align="center">
-  <img src="assets/mission.svg" width="620" alt="Mission"/>
+<img src="https://img.shields.io/badge/AWS-1e3a8a?style=for-the-badge&logo=amazonwebservices&logoColor=d6def5&labelColor=0d1530" alt="AWS"/>
+<img src="https://img.shields.io/badge/Linux-1e3a8a?style=for-the-badge&logo=linux&logoColor=d6def5&labelColor=0d1530" alt="Linux"/>
+<img src="https://img.shields.io/badge/Python-1e3a8a?style=for-the-badge&logo=python&logoColor=d6def5&labelColor=0d1530" alt="Python"/>
+<img src="https://img.shields.io/badge/Bash-1e3a8a?style=for-the-badge&logo=gnubash&logoColor=d6def5&labelColor=0d1530" alt="Bash"/>
 </div>
 
 ---
- 
+
 <div align="center">
   <img src="assets/focus.svg" width="620" alt="Areas of Focus"/>
 </div>
 
 ---
 
- 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=speeziq&theme=dark&hide_border=false&border=444444&background=000000&stroke=444444&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=cfcfcf&dates=9e9e9e" alt="Streak Stats"/>
-</div>
-
----
- 
-<div align="center">
-<a href="https://github.com/speeziq"><img src="https://img.shields.io/badge/GitHub-speeziq-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<!-- Uncomment and edit the ones you use:
-<a href="https://t.me/username"><img src="https://img.shields.io/badge/Telegram-username-222222?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-<a href="https://twitter.com/username"><img src="https://img.shields.io/badge/Twitter-username-222222?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-<a href="https://linkedin.com/in/username"><img src="https://img.shields.io/badge/LinkedIn-Profile-222222?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://app.hackthebox.com/profile/ID"><img src="https://img.shields.io/badge/HackTheBox-Profile-222222?style=for-the-badge&logo=hackthebox&logoColor=white" alt="HackTheBox"/></a>
--->
- 
-</div>
-
----
- 
-<div align="center">
-<img src="assets/disclaimer.svg" width="620" alt="Disclaimer"/>
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=FFFFFF&center=true&vCenter=true&width=640&lines=%22The+quieter+you+become%2C+the+more+you+can+hear.%22;%22Security+is+a+process%2C+not+a+product.%22;%22Every+binary+tells+a+story.%22" alt="Quotes"/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4d4d4d,100:000000&height=120&section=footer" width="100%" alt="footer"/>
+<a href="https://github.com/speeziq"><img src="https://img.shields.io/badge/GitHub-speeziq-1e3a8a?style=for-the-badge&logo=github&logoColor=d6def5&labelColor=0d1530" alt="GitHub"/></a>
+<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0d1530&height=120&section=footer" width="100%" alt="footer"/>
 </div>
