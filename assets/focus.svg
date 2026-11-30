@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="490" viewBox="0 0 820 490" font-family="'Fira Code','Courier New',monospace">
+<style>.f{animation:fade .8s ease both}@keyframes fade{from{opacity:0}to{opacity:1}}</style>
+<rect x="1" y="1" width="818" height="488" rx="14" fill="#14234f" stroke="#34509f" stroke-width="2"/>
+<path d="M1 41 V15 a14 14 0 0 1 14 -14 H805 a14 14 0 0 1 14 14 V41 Z" fill="#1b2f6b"/>
+<line x1="1" x2="819" y1="41" y2="41" stroke="#34509f"/>
+<circle cx="26" cy="21" r="6" fill="#8fa8ff"/><circle cx="46" cy="21" r="6" fill="#5f7fe0"/><circle cx="66" cy="21" r="6" fill="#3d5cc0"/>
+<text x="410" y="26" text-anchor="middle" font-size="13" fill="#a3b2dc">focus.sh</text>
+<g class="f" style="animation-delay:0.20s">
+<rect x="30" y="62" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
+<rect x="46" y="84" width="40" height="40" rx="10" fill="#2a4bb0"/>
+<text x="66" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">01</text>
+<text x="102" y="96" font-size="14" font-weight="bold" fill="#e1e8fa">Secure CI/CD Pipelines</text>
+<text x="102" y="117" font-size="11.5" fill="#a3b2dc">Security gates, signed builds, SBOM and</text>
+<text x="102" y="134" font-size="11.5" fill="#a3b2dc">automated checks on every commit</text>
+<line x1="46" x2="384" y1="148" y2="148" stroke="#34509f"/>
+<text x="46" y="168" font-size="11" fill="#8fa8ff">GH Actions · GitLab CI · Jenkins · Cosign</text>
+</g>
+<g class="f" style="animation-delay:0.45s">
+<rect x="420" y="62" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
+<rect x="436" y="84" width="40" height="40" rx="10" fill="#2a4bb0"/>
+<text x="456" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">02</text>
+<text x="492" y="96" font-size="14" font-weight="bold" fill="#e1e8fa">Container &amp; Kubernetes</text>
+<text x="492" y="117" font-size="11.5" fill="#a3b2dc">Image hardening, runtime policies,</text>
+<text x="492" y="134" font-size="11.5" fill="#a3b2dc">cluster security and RBAC</text>
+<line x1="436" x2="774" y1="148" y2="148" stroke="#34509f"/>
+<text x="436" y="168" font-size="11" fill="#8fa8ff">Trivy · Falco · Kyverno · Docker · Helm</text>
+</g>
+<g class="f" style="animation-delay:0.70s">
+<rect x="30" y="198" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
+<rect x="46" y="220" width="40" height="40" rx="10" fill="#2a4bb0"/>
+<text x="66" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">03</text>
+<text x="102" y="232" font-size="14" font-weight="bold" fill="#e1e8fa">Infrastructure as Code</text>
+<text x="102" y="253" font-size="11.5" fill="#a3b2dc">Terraform and Ansible with policy-as-</text>
+<text x="102" y="270" font-size="11.5" fill="#a3b2dc">code and misconfiguration scanning</text>
+<line x1="46" x2="384" y1="284" y2="284" stroke="#34509f"/>
+<text x="46" y="304" font-size="11" fill="#8fa8ff">Terraform · Ansible · Checkov · OPA</text>
+</g>
+<g class="f" style="animation-delay:0.95s">
+<rect x="420" y="198" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
+<rect x="436" y="220" width="40" height="40" rx="10" fill="#2a4bb0"/>
+<text x="456" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">04</text>
+<text x="492" y="232" font-size="14" font-weight="bold" fill="#e1e8fa">Secrets &amp; Access</text>
+<text x="492" y="253" font-size="11.5" fill="#a3b2dc">Vault, least privilege, key rotation</text>
+<text x="492" y="270" font-size="11.5" fill="#a3b2dc">and identity management</text>
+<line x1="436" x2="774" y1="284" y2="284" stroke="#34509f"/>
+<text x="436" y="304" font-size="11" fill="#8fa8ff">Vault · IAM · RBAC · mTLS</text>
+</g>
+<g class="f" style="animation-delay:1.20s">
+<rect x="30" y="334" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
+<rect x="46" y="356" width="40" height="40" rx="10" fill="#2a4bb0"/>
+<text x="66" y="382" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">05</text>
+<text x="102" y="368" font-size="14" font-weight="bold" fill="#e1e8fa">SAST / DAST / SCA</text>
+<text x="102" y="389" font-size="11.5" fill="#a3b2dc">Code, dependency and runtime</text>
+<text x="102" y="406" font-size="11.5" fill="#a3b2dc">vulnerability scanning in the pipeline</text>
+<line x1="46" x2="384" y1="420" y2="420" stroke="#34509f"/>
+<text x="46" y="440" font-size="11" fill="#8fa8ff">SonarQube · Semgrep · Snyk · OWASP ZAP</text>
+</g>
+<g class="f" style="animation-delay:1.45s">
+<rect x="420" y="334" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
+<rect x="436" y="356" width="40" height="40" rx="10" fill="#2a4bb0"/>
+<text x="456" y="382" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">06</text>
+<text x="492" y="368" font-size="14" font-weight="bold" fill="#e1e8fa">Monitoring &amp; Compliance</text>
+<text x="492" y="389" font-size="11.5" fill="#a3b2dc">Logging, alerting, audit trails and</text>
+<text x="492" y="406" font-size="11.5" fill="#a3b2dc">continuous compliance checks</text>
+<line x1="436" x2="774" y1="420" y2="420" stroke="#34509f"/>
+<text x="436" y="440" font-size="11" fill="#8fa8ff">Prometheus · Grafana · ELK · CIS · SOC2</text>
+</g>
+</svg>
