@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="410" viewBox="0 0 820 410" font-family="'Fira Code','Courier New',monospace">
+<style>.f{animation:fade .8s ease both}@keyframes fade{from{opacity:0}to{opacity:1}}</style>
+<rect x="1" y="1" width="818" height="408" rx="14" fill="#0d1530" stroke="#25356e" stroke-width="2"/>
+<path d="M1 41 V15 a14 14 0 0 1 14 -14 H805 a14 14 0 0 1 14 14 V41 Z" fill="#111b3d"/>
+<line x1="1" x2="819" y1="41" y2="41" stroke="#25356e"/>
+<circle cx="26" cy="21" r="6" fill="#5b7cfa"/><circle cx="46" cy="21" r="6" fill="#3d57b8"/><circle cx="66" cy="21" r="6" fill="#2a3d85"/>
+<text x="410" y="26" text-anchor="middle" font-size="13" fill="#8f9cc4">focus.sh</text>
+<g class="f" style="animation-delay:0.20s">
+<rect x="30" y="62" width="370" height="96" rx="12" fill="#111b3d" stroke="#25356e" stroke-width="1.5"/>
+<rect x="46" y="90" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="66" y="116" text-anchor="middle" font-size="15" font-weight="bold" fill="#d6def5">01</text>
+<text x="102" y="100" font-size="14" font-weight="bold" fill="#d6def5">Secure CI/CD Pipelines</text>
+<text x="102" y="122" font-size="11.5" fill="#8f9cc4">Security gates, signed builds and</text>
+<text x="102" y="139" font-size="11.5" fill="#8f9cc4">automated checks on every commit</text>
+</g>
+<g class="f" style="animation-delay:0.45s">
+<rect x="420" y="62" width="370" height="96" rx="12" fill="#111b3d" stroke="#25356e" stroke-width="1.5"/>
+<rect x="436" y="90" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="456" y="116" text-anchor="middle" font-size="15" font-weight="bold" fill="#d6def5">02</text>
+<text x="492" y="100" font-size="14" font-weight="bold" fill="#d6def5">Container &amp; Kubernetes</text>
+<text x="492" y="122" font-size="11.5" fill="#8f9cc4">Image hardening, runtime policies,</text>
+<text x="492" y="139" font-size="11.5" fill="#8f9cc4">cluster security and RBAC</text>
+</g>
+<g class="f" style="animation-delay:0.70s">
+<rect x="30" y="174" width="370" height="96" rx="12" fill="#111b3d" stroke="#25356e" stroke-width="1.5"/>
+<rect x="46" y="202" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="66" y="228" text-anchor="middle" font-size="15" font-weight="bold" fill="#d6def5">03</text>
+<text x="102" y="212" font-size="14" font-weight="bold" fill="#d6def5">Infrastructure as Code</text>
+<text x="102" y="234" font-size="11.5" fill="#8f9cc4">Terraform and Ansible with policy-as-</text>
+<text x="102" y="251" font-size="11.5" fill="#8f9cc4">code and misconfiguration scanning</text>
+</g>
+<g class="f" style="animation-delay:0.95s">
+<rect x="420" y="174" width="370" height="96" rx="12" fill="#111b3d" stroke="#25356e" stroke-width="1.5"/>
+<rect x="436" y="202" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="456" y="228" text-anchor="middle" font-size="15" font-weight="bold" fill="#d6def5">04</text>
+<text x="492" y="212" font-size="14" font-weight="bold" fill="#d6def5">Secrets &amp; Access</text>
+<text x="492" y="234" font-size="11.5" fill="#8f9cc4">Vault, least privilege, key rotation</text>
+<text x="492" y="251" font-size="11.5" fill="#8f9cc4">and identity management</text>
+</g>
+<g class="f" style="animation-delay:1.20s">
+<rect x="30" y="286" width="370" height="96" rx="12" fill="#111b3d" stroke="#25356e" stroke-width="1.5"/>
+<rect x="46" y="314" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="66" y="340" text-anchor="middle" font-size="15" font-weight="bold" fill="#d6def5">05</text>
+<text x="102" y="324" font-size="14" font-weight="bold" fill="#d6def5">SAST / DAST / SCA</text>
+<text x="102" y="346" font-size="11.5" fill="#8f9cc4">Code, dependency and runtime</text>
+<text x="102" y="363" font-size="11.5" fill="#8f9cc4">vulnerability scanning in the pipeline</text>
+</g>
+<g class="f" style="animation-delay:1.45s">
+<rect x="420" y="286" width="370" height="96" rx="12" fill="#111b3d" stroke="#25356e" stroke-width="1.5"/>
+<rect x="436" y="314" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="456" y="340" text-anchor="middle" font-size="15" font-weight="bold" fill="#d6def5">06</text>
+<text x="492" y="324" font-size="14" font-weight="bold" fill="#d6def5">Monitoring &amp; Compliance</text>
+<text x="492" y="346" font-size="11.5" fill="#8f9cc4">Logging, alerting, audit trails and</text>
+<text x="492" y="363" font-size="11.5" fill="#8f9cc4">continuous compliance checks</text>
+</g>
+</svg>

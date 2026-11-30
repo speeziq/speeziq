@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="'Fira Code','Courier New',monospace">
+<style>.f{animation:fade .8s ease both}@keyframes fade{from{opacity:0}to{opacity:1}}</style>
+<rect x="1" y="1" width="818" height="298" rx="14" fill="#0d1530" stroke="#25356e" stroke-width="2"/>
+<path d="M1 41 V15 a14 14 0 0 1 14 -14 H805 a14 14 0 0 1 14 14 V41 Z" fill="#111b3d"/>
+<line x1="1" x2="819" y1="41" y2="41" stroke="#25356e"/>
+<circle cx="26" cy="21" r="6" fill="#5b7cfa"/><circle cx="46" cy="21" r="6" fill="#3d57b8"/><circle cx="66" cy="21" r="6" fill="#2a3d85"/>
+<text x="410" y="26" text-anchor="middle" font-size="13" fill="#8f9cc4">speeziq@devsecops: ~</text>
+<text x="30" y="78" font-size="15" fill="#d6def5" class="f"><tspan fill="#5b7cfa">speeziq@devsecops</tspan>:~$ cat about.txt</text>
+<g class="f" style="animation-delay:0.30s"><text x="30" y="118" font-size="14" fill="#8f9cc4">[+] Name</text><text x="175" y="118" font-size="14" fill="#25356e">:</text><text x="195" y="118" font-size="14" fill="#d6def5">speeziq</text></g>
+<g class="f" style="animation-delay:0.55s"><text x="30" y="148" font-size="14" fill="#8f9cc4">[+] Role</text><text x="175" y="148" font-size="14" fill="#25356e">:</text><text x="195" y="148" font-size="14" fill="#d6def5">DevSecOps Engineer</text></g>
+<g class="f" style="animation-delay:0.80s"><text x="30" y="178" font-size="14" fill="#8f9cc4">[+] Focus</text><text x="175" y="178" font-size="14" fill="#25356e">:</text><text x="195" y="178" font-size="14" fill="#d6def5">Secure CI/CD, Cloud &amp; Container Security</text></g>
+<g class="f" style="animation-delay:1.05s"><text x="30" y="208" font-size="14" fill="#8f9cc4">[+] Stack</text><text x="175" y="208" font-size="14" fill="#25356e">:</text><text x="195" y="208" font-size="14" fill="#d6def5">Docker | Kubernetes | Terraform | GitHub Actions</text></g>
+<g class="f" style="animation-delay:1.30s"><text x="30" y="238" font-size="14" fill="#8f9cc4">[+] Mindset</text><text x="175" y="238" font-size="14" fill="#25356e">:</text><text x="195" y="238" font-size="14" fill="#d6def5">Shift security left. Automate everything.</text></g>
+<g class="f" style="animation-delay:1.55s"><text x="30" y="268" font-size="14" fill="#8f9cc4">[+] Status</text><text x="175" y="268" font-size="14" fill="#25356e">:</text><text x="195" y="268" font-size="14" fill="#d6def5">Building secure pipelines, one commit at a time</text></g>
+</svg>
