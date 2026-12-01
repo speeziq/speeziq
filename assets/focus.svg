@@ -1,68 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="490" viewBox="0 0 820 490" font-family="'Fira Code','Courier New',monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="490" viewBox="0 0 820 490" font-family="'Fira Code','Courier New',monospace" xmlns:c2pa="http://c2pa.org/manifest">
 <style>.f{animation:fade .8s ease both}@keyframes fade{from{opacity:0}to{opacity:1}}</style>
-<rect x="1" y="1" width="818" height="488" rx="14" fill="#14234f" stroke="#34509f" stroke-width="2"/>
-<path d="M1 41 V15 a14 14 0 0 1 14 -14 H805 a14 14 0 0 1 14 14 V41 Z" fill="#1b2f6b"/>
-<line x1="1" x2="819" y1="41" y2="41" stroke="#34509f"/>
-<circle cx="26" cy="21" r="6" fill="#8fa8ff"/><circle cx="46" cy="21" r="6" fill="#5f7fe0"/><circle cx="66" cy="21" r="6" fill="#3d5cc0"/>
-<text x="410" y="26" text-anchor="middle" font-size="13" fill="#a3b2dc">focus.sh</text>
+<rect x="1" y="1" width="818" height="488" rx="14" fill="#0c1633" stroke="#1f3270" stroke-width="2"/>
+<path d="M1 41 V15 a14 14 0 0 1 14 -14 H805 a14 14 0 0 1 14 14 V41 Z" fill="#111e45"/>
+<line x1="1" x2="819" y1="41" y2="41" stroke="#1f3270"/>
+<circle cx="26" cy="21" r="6" fill="#4a5a96"/><circle cx="46" cy="21" r="6" fill="#3a4a85"/><circle cx="66" cy="21" r="6" fill="#2c3a6e"/>
+<text x="410" y="26" text-anchor="middle" font-size="13" fill="#9aa0b4">focus.sh</text>
 <g class="f" style="animation-delay:0.20s">
-<rect x="30" y="62" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
-<rect x="46" y="84" width="40" height="40" rx="10" fill="#2a4bb0"/>
-<text x="66" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">01</text>
-<text x="102" y="96" font-size="14" font-weight="bold" fill="#e1e8fa">Secure CI/CD Pipelines</text>
-<text x="102" y="117" font-size="11.5" fill="#a3b2dc">Security gates, signed builds, SBOM and</text>
-<text x="102" y="134" font-size="11.5" fill="#a3b2dc">automated checks on every commit</text>
-<line x1="46" x2="384" y1="148" y2="148" stroke="#34509f"/>
-<text x="46" y="168" font-size="11" fill="#8fa8ff">GH Actions · GitLab CI · Jenkins · Cosign</text>
+<rect x="30" y="62" width="370" height="120" rx="12" fill="#111e45" stroke="#1f3270" stroke-width="1.5"/>
+<rect x="46" y="84" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="66" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#dcdfe8">01</text>
+<text x="102" y="96" font-size="14" font-weight="bold" fill="#dcdfe8">Secure CI/CD Pipelines</text>
+<text x="102" y="117" font-size="11.5" fill="#9aa0b4">Security gates, signed builds, SBOM and</text>
+<text x="102" y="134" font-size="11.5" fill="#9aa0b4">automated checks on every commit</text>
+<line x1="46" x2="384" y1="148" y2="148" stroke="#1f3270"/>
+<text x="46" y="168" font-size="11" fill="#b4b9c9">GH Actions · GitLab CI · Jenkins · Cosign</text>
 </g>
 <g class="f" style="animation-delay:0.45s">
-<rect x="420" y="62" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
-<rect x="436" y="84" width="40" height="40" rx="10" fill="#2a4bb0"/>
-<text x="456" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">02</text>
-<text x="492" y="96" font-size="14" font-weight="bold" fill="#e1e8fa">Container &amp; Kubernetes</text>
-<text x="492" y="117" font-size="11.5" fill="#a3b2dc">Image hardening, runtime policies,</text>
-<text x="492" y="134" font-size="11.5" fill="#a3b2dc">cluster security and RBAC</text>
-<line x1="436" x2="774" y1="148" y2="148" stroke="#34509f"/>
-<text x="436" y="168" font-size="11" fill="#8fa8ff">Trivy · Falco · Kyverno · Docker · Helm</text>
+<rect x="420" y="62" width="370" height="120" rx="12" fill="#111e45" stroke="#1f3270" stroke-width="1.5"/>
+<rect x="436" y="84" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="456" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#dcdfe8">02</text>
+<text x="492" y="96" font-size="14" font-weight="bold" fill="#dcdfe8">Container &amp; Kubernetes</text>
+<text x="492" y="117" font-size="11.5" fill="#9aa0b4">Image hardening, runtime policies,</text>
+<text x="492" y="134" font-size="11.5" fill="#9aa0b4">cluster security and RBAC</text>
+<line x1="436" x2="774" y1="148" y2="148" stroke="#1f3270"/>
+<text x="436" y="168" font-size="11" fill="#b4b9c9">Trivy · Falco · Kyverno · Docker · Helm</text>
 </g>
 <g class="f" style="animation-delay:0.70s">
-<rect x="30" y="198" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
-<rect x="46" y="220" width="40" height="40" rx="10" fill="#2a4bb0"/>
-<text x="66" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">03</text>
-<text x="102" y="232" font-size="14" font-weight="bold" fill="#e1e8fa">Infrastructure as Code</text>
-<text x="102" y="253" font-size="11.5" fill="#a3b2dc">Terraform and Ansible with policy-as-</text>
-<text x="102" y="270" font-size="11.5" fill="#a3b2dc">code and misconfiguration scanning</text>
-<line x1="46" x2="384" y1="284" y2="284" stroke="#34509f"/>
-<text x="46" y="304" font-size="11" fill="#8fa8ff">Terraform · Ansible · Checkov · OPA</text>
+<rect x="30" y="198" width="370" height="120" rx="12" fill="#111e45" stroke="#1f3270" stroke-width="1.5"/>
+<rect x="46" y="220" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="66" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#dcdfe8">03</text>
+<text x="102" y="232" font-size="14" font-weight="bold" fill="#dcdfe8">Infrastructure as Code</text>
+<text x="102" y="253" font-size="11.5" fill="#9aa0b4">Terraform and Ansible with policy-as-</text>
+<text x="102" y="270" font-size="11.5" fill="#9aa0b4">code and misconfiguration scanning</text>
+<line x1="46" x2="384" y1="284" y2="284" stroke="#1f3270"/>
+<text x="46" y="304" font-size="11" fill="#b4b9c9">Terraform · Ansible · Checkov · OPA</text>
 </g>
 <g class="f" style="animation-delay:0.95s">
-<rect x="420" y="198" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
-<rect x="436" y="220" width="40" height="40" rx="10" fill="#2a4bb0"/>
-<text x="456" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">04</text>
-<text x="492" y="232" font-size="14" font-weight="bold" fill="#e1e8fa">Secrets &amp; Access</text>
-<text x="492" y="253" font-size="11.5" fill="#a3b2dc">Vault, least privilege, key rotation</text>
-<text x="492" y="270" font-size="11.5" fill="#a3b2dc">and identity management</text>
-<line x1="436" x2="774" y1="284" y2="284" stroke="#34509f"/>
-<text x="436" y="304" font-size="11" fill="#8fa8ff">Vault · IAM · RBAC · mTLS</text>
+<rect x="420" y="198" width="370" height="120" rx="12" fill="#111e45" stroke="#1f3270" stroke-width="1.5"/>
+<rect x="436" y="220" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="456" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#dcdfe8">04</text>
+<text x="492" y="232" font-size="14" font-weight="bold" fill="#dcdfe8">Secrets &amp; Access</text>
+<text x="492" y="253" font-size="11.5" fill="#9aa0b4">Vault, least privilege, key rotation</text>
+<text x="492" y="270" font-size="11.5" fill="#9aa0b4">and identity management</text>
+<line x1="436" x2="774" y1="284" y2="284" stroke="#1f3270"/>
+<text x="436" y="304" font-size="11" fill="#b4b9c9">Vault · IAM · RBAC · mTLS</text>
 </g>
 <g class="f" style="animation-delay:1.20s">
-<rect x="30" y="334" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
-<rect x="46" y="356" width="40" height="40" rx="10" fill="#2a4bb0"/>
-<text x="66" y="382" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">05</text>
-<text x="102" y="368" font-size="14" font-weight="bold" fill="#e1e8fa">SAST / DAST / SCA</text>
-<text x="102" y="389" font-size="11.5" fill="#a3b2dc">Code, dependency and runtime</text>
-<text x="102" y="406" font-size="11.5" fill="#a3b2dc">vulnerability scanning in the pipeline</text>
-<line x1="46" x2="384" y1="420" y2="420" stroke="#34509f"/>
-<text x="46" y="440" font-size="11" fill="#8fa8ff">SonarQube · Semgrep · Snyk · OWASP ZAP</text>
+<rect x="30" y="334" width="370" height="120" rx="12" fill="#111e45" stroke="#1f3270" stroke-width="1.5"/>
+<rect x="46" y="356" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="66" y="382" text-anchor="middle" font-size="15" font-weight="bold" fill="#dcdfe8">05</text>
+<text x="102" y="368" font-size="14" font-weight="bold" fill="#dcdfe8">SAST / DAST / SCA</text>
+<text x="102" y="389" font-size="11.5" fill="#9aa0b4">Code, dependency and runtime</text>
+<text x="102" y="406" font-size="11.5" fill="#9aa0b4">vulnerability scanning in the pipeline</text>
+<line x1="46" x2="384" y1="420" y2="420" stroke="#1f3270"/>
+<text x="46" y="440" font-size="11" fill="#b4b9c9">SonarQube · Semgrep · Snyk · OWASP ZAP</text>
 </g>
 <g class="f" style="animation-delay:1.45s">
-<rect x="420" y="334" width="370" height="120" rx="12" fill="#1b2f6b" stroke="#34509f" stroke-width="1.5"/>
-<rect x="436" y="356" width="40" height="40" rx="10" fill="#2a4bb0"/>
-<text x="456" y="382" text-anchor="middle" font-size="15" font-weight="bold" fill="#e1e8fa">06</text>
-<text x="492" y="368" font-size="14" font-weight="bold" fill="#e1e8fa">Monitoring &amp; Compliance</text>
-<text x="492" y="389" font-size="11.5" fill="#a3b2dc">Logging, alerting, audit trails and</text>
-<text x="492" y="406" font-size="11.5" fill="#a3b2dc">continuous compliance checks</text>
-<line x1="436" x2="774" y1="420" y2="420" stroke="#34509f"/>
-<text x="436" y="440" font-size="11" fill="#8fa8ff">Prometheus · Grafana · ELK · CIS · SOC2</text>
+<rect x="420" y="334" width="370" height="120" rx="12" fill="#111e45" stroke="#1f3270" stroke-width="1.5"/>
+<rect x="436" y="356" width="40" height="40" rx="10" fill="#1e3a8a"/>
+<text x="456" y="382" text-anchor="middle" font-size="15" font-weight="bold" fill="#dcdfe8">06</text>
+<text x="492" y="368" font-size="14" font-weight="bold" fill="#dcdfe8">Monitoring &amp; Compliance</text>
+<text x="492" y="389" font-size="11.5" fill="#9aa0b4">Logging, alerting, audit trails and</text>
+<text x="492" y="406" font-size="11.5" fill="#9aa0b4">continuous compliance checks</text>
+<line x1="436" x2="774" y1="420" y2="420" stroke="#1f3270"/>
+<text x="436" y="440" font-size="11" fill="#b4b9c9">Prometheus · Grafana · ELK · CIS · SOC2</text>
 </g>
-</svg>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3NjQ3NTFiZC0wOGEzLTQ5YWYtYjJkZS04YmYwYmE3MzljYjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKXhi5Y2VXUn0Bz8dr6yq/MAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYWRmZDE0Yy1mZDBhLTQ1NDYtODhmYS03M2Q5MDEzZjRlODJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoyp/Kg+JaAVEnHXkIxyc8JAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggJ5gTHh4io8skrckNIFlkQ4MZvhcD0UGK3EF00nje4fOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJyJm2IR8WzgXm7LHrySCaoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGkW+J0UmF74Mf2cyOOIzM2yV5fTmaMb4SdJBf3nk6PzZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRUwZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjc2NDc1MWJkLTA4YTMtNDlhZi1iMmRlLThiZjBiYTczOWNiOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFjZTE4YTk1LTQyOTItNDUyYi04ODEwLTdjODhjYTAyOGQxZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAnmBMeHiKjyyStyQ0gWWRDgxm+FwPRQYrcQXTSeN7h86JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbkiN2JVi7tF6I5L5sGcD7aOHPZ41XAPVdpH9DEVgymiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggEuCmBUqPKkgEaJ6XAVk71U/dkCcXZ8zMA2FZlbdS9ad0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAV6ikIy5xmEv4gkWoOCC6rmdiH4CBYuNsO0534hwmkZ1pBVXSDlsQFwRbBNS7M6xTa7RPucmQEBAQ80TRT8ExI=</c2pa:manifest></metadata></svg>
