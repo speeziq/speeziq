@@ -5,7 +5,7 @@
 </a>
 </div>
 
-
+---
 
 <div align="center">
   <img src="assets/about.svg" width="620" alt="About"/>
@@ -57,7 +57,7 @@
   <img src="assets/focus.svg" width="620" alt="Areas of Focus"/>
 </div>
 
-
+---
 
 <div align="center">
 <a href="https://github.com/speeziq"><img src="https://img.shields.io/badge/GitHub-speeziq-232a52?style=for-the-badge&logo=github&logoColor=d6d4de&labelColor=232a52" alt="GitHub"/></a>
