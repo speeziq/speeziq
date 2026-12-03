@@ -6,6 +6,7 @@
 </div>
 
 
+
 <div align="center">
   <img src="assets/about.svg" width="620" alt="About"/>
 </div>
@@ -51,9 +52,11 @@
 </div>
 
 
+
 <div align="center">
   <img src="assets/focus.svg" width="620" alt="Areas of Focus"/>
 </div>
+
 
 
 <div align="center">
