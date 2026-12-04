@@ -9,7 +9,7 @@
 <div align="center">
   <img src="assets/about.svg" width="620" alt="About"/>
 </div>
-<br/>
+<br/><br/>
 <div align="center">
 <img src="https://img.shields.io/badge/GitHub_Actions-232a52?style=for-the-badge&logo=githubactions&logoColor=d6d4de&labelColor=232a52" alt="GitHub Actions"/>
 <img src="https://img.shields.io/badge/GitLab_CI-232a52?style=for-the-badge&logo=gitlab&logoColor=d6d4de&labelColor=232a52" alt="GitLab CI"/>
