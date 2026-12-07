@@ -49,6 +49,7 @@
 <img src="https://img.shields.io/badge/Bash-232a52?style=for-the-badge&logo=gnubash&logoColor=d6d4de&labelColor=232a52" alt="Bash"/>
 <img src="https://img.shields.io/badge/Go-232a52?style=for-the-badge&logo=go&logoColor=d6d4de&labelColor=232a52" alt="Go"/>
 <img src="https://img.shields.io/badge/TypeScript-232a52?style=for-the-badge&logo=typescript&logoColor=d6d4de&labelColor=232a52" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Rust-232a52?style=for-the-badge&logo=rust&logoColor=d6d4de&labelColor=232a52" alt="Rust"/>
 </div>
 
 <br/><br/>
