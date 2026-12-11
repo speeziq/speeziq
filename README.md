@@ -1,7 +1,7 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:232a52&height=230&section=header&text=Speeziq&fontSize=72&fontColor=d6d4de&animation=fadeIn&fontAlignY=34&desc=Red%20Team%20Operator&descAlignY=70&descSize=22&descColor=948f9c" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:232a52&height=230&section=header&text=Speeziq&fontSize=72&fontColor=d6d4de&animation=fadeIn&fontAlignY=34&desc=Ethical%20Hacker&descAlignY=70&descSize=22&descColor=948f9c" width="100%" alt="header"/>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=948F9C&center=true&vCenter=true&width=760&lines=%3E+whoami+%3E%3E+Red+Team+Operator;%3E+Ethical+Hacking+%7C+Reverse+Engineering;%3E+Active+Directory+%7C+Programming" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=948F9C&center=true&vCenter=true&width=760&lines=%3E+whoami+%3E%3E+Ethical+Hacker;%3E+Windows+%7C+Active+Directory+%7C+IDA;%3E+Reverse+Engineering+%7C+Bypass+Research;%3E+C+%7C+C%2B%2B+%7C+Assembly+%7C+Python" alt="Typing SVG" />
 </a>
 </div>
 
@@ -17,17 +17,29 @@
 <img src="https://img.shields.io/badge/Metasploit-232a52?style=for-the-badge&logo=metasploit&logoColor=d6d4de&labelColor=232a52" alt="Metasploit"/>
 <img src="https://img.shields.io/badge/Wireshark-232a52?style=for-the-badge&logo=wireshark&logoColor=d6d4de&labelColor=232a52" alt="Wireshark"/>
 <br/>
+<img src="https://img.shields.io/badge/Windows-232a52?style=for-the-badge&logo=windows&logoColor=d6d4de&labelColor=232a52" alt="Windows"/>
+<img src="https://img.shields.io/badge/Active_Directory-232a52?style=for-the-badge&labelColor=232a52" alt="Active Directory"/>
+<img src="https://img.shields.io/badge/PowerShell-232a52?style=for-the-badge&logo=powershell&logoColor=d6d4de&labelColor=232a52" alt="PowerShell"/>
 <img src="https://img.shields.io/badge/BloodHound-232a52?style=for-the-badge&labelColor=232a52" alt="BloodHound"/>
 <img src="https://img.shields.io/badge/Impacket-232a52?style=for-the-badge&labelColor=232a52" alt="Impacket"/>
 <img src="https://img.shields.io/badge/NetExec-232a52?style=for-the-badge&labelColor=232a52" alt="NetExec"/>
 <img src="https://img.shields.io/badge/Kerberos-232a52?style=for-the-badge&labelColor=232a52" alt="Kerberos"/>
 <img src="https://img.shields.io/badge/LDAP-232a52?style=for-the-badge&labelColor=232a52" alt="LDAP"/>
+<img src="https://img.shields.io/badge/Sysinternals-232a52?style=for-the-badge&labelColor=232a52" alt="Sysinternals"/>
 <br/>
-<img src="https://img.shields.io/badge/Ghidra-232a52?style=for-the-badge&labelColor=232a52" alt="Ghidra"/>
 <img src="https://img.shields.io/badge/IDA_Pro-232a52?style=for-the-badge&labelColor=232a52" alt="IDA Pro"/>
-<img src="https://img.shields.io/badge/GDB-232a52?style=for-the-badge&labelColor=232a52" alt="GDB"/>
+<img src="https://img.shields.io/badge/Ghidra-232a52?style=for-the-badge&labelColor=232a52" alt="Ghidra"/>
 <img src="https://img.shields.io/badge/x64dbg-232a52?style=for-the-badge&labelColor=232a52" alt="x64dbg"/>
+<img src="https://img.shields.io/badge/WinDbg-232a52?style=for-the-badge&labelColor=232a52" alt="WinDbg"/>
+<img src="https://img.shields.io/badge/GDB-232a52?style=for-the-badge&labelColor=232a52" alt="GDB"/>
 <img src="https://img.shields.io/badge/Radare2-232a52?style=for-the-badge&labelColor=232a52" alt="Radare2"/>
+<br/>
+<img src="https://img.shields.io/badge/Bypass_Research-232a52?style=for-the-badge&labelColor=232a52" alt="Bypass Research"/>
+<img src="https://img.shields.io/badge/AMSI-232a52?style=for-the-badge&labelColor=232a52" alt="AMSI"/>
+<img src="https://img.shields.io/badge/UAC-232a52?style=for-the-badge&labelColor=232a52" alt="UAC"/>
+<img src="https://img.shields.io/badge/AV%2FEDR-232a52?style=for-the-badge&labelColor=232a52" alt="AV/EDR"/>
+<img src="https://img.shields.io/badge/Sandbox-232a52?style=for-the-badge&labelColor=232a52" alt="Sandbox"/>
+<img src="https://img.shields.io/badge/YARA-232a52?style=for-the-badge&labelColor=232a52" alt="YARA"/>
 <br/>
 <img src="https://img.shields.io/badge/TCP%2FIP-232a52?style=for-the-badge&labelColor=232a52" alt="TCP/IP"/>
 <img src="https://img.shields.io/badge/DNS-232a52?style=for-the-badge&labelColor=232a52" alt="DNS"/>
