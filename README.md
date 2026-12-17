@@ -21,15 +21,12 @@ Reverse engineering is a supporting skill I use when needed.
 
 ---
 
-## Stack
+## Tech Stack
 
-**Languages**
-
-C · C++ · C# · Assembly · Go · Rust
-
-**Systems & Platforms**
-
-Linux · Windows · Active Directory
+| **Programming Languages** | **Operating Systems** | **Tools & Platforms** |
+|:---:|:---:|:---:|
+| C · C++ · C# | Linux | IDA Pro |
+| Assembly · Go · Rust | Windows | Active Directory |
 
 ---
 
