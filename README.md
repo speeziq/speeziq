@@ -6,7 +6,9 @@
 
 ## About
 
-I'm an ethical hacker. I carry out real, authorized attacks to test how well an organization can prevent, detect and respond, then I report what I found so defenders can improve. Reverse engineering is a supporting skill I use when a job needs it.
+I'm an ethical hacker. I carry out real, authorized attacks to test how well an organization can prevent, detect and respond. I report my findings so defenders can improve their security.
+
+Reverse engineering is a supporting skill I use when needed.
 
 ---
 
@@ -15,7 +17,7 @@ I'm an ethical hacker. I carry out real, authorized attacks to test how well an 
 - **Ethical Hacking**
 - **Active Directory** and **Windows**
 - **Reverse Engineering** with IDA Pro
-- **Low-level programming**
+- **Low-level Programming**
 
 ---
 
