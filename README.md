@@ -40,12 +40,6 @@ Reverse engineering is a supporting skill I use when needed.
 
 ---
 
-## Penetration Testing Phases
+## Hacking Phases
 
 <img src="assets/phases.svg" width="100%" alt="The five phases of a penetration test"/>
-
-1. **Reconnaissance**
-2. **Scanning**
-3. **Gaining Access**
-4. **Maintaining Access**
-5. **Covering Tracks**
