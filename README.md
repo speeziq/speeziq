@@ -35,6 +35,8 @@ Reverse engineering is a supporting skill I use when needed.
 ## Links
 
 - GitHub: [github.com/speeziq](https://github.com/speeziq)
+- Discord: [speeziq](https://discord.com/users/speeziq)
+- X: [@speeziq](https://x.com/speeziq)
 
 ---
 
