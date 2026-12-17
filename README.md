@@ -23,18 +23,17 @@ Reverse engineering is a supporting skill I use when needed.
 
 ## Tech Stack
 
-<table>
-  <tr>
-    <th>Programming Languages</th>
-    <th>Web Technologies</th>
-    <th>Systems & Tools</th>
-  </tr>
-  <tr>
-    <td>C · C++ · C#<br>Assembly · Go · Rust<br>Python · Bash · PowerShell</td>
-    <td>HTML · CSS<br>JavaScript · TypeScript</td>
-    <td>Linux · Windows<br>Active Directory<br>IDA Pro</td>
-  </tr>
-</table>
+| **Programming Languages** | **Web Technologies** | **Systems & Tools** |
+|:---|:---|:---|
+| - C | - HTML | - Linux |
+| - C++ | - CSS | - Windows |
+| - C# | - JavaScript | - Active Directory |
+| - Assembly | - TypeScript | - IDA Pro |
+| - Go | | |
+| - Rust | | |
+| - Python | | |
+| - Bash | | |
+| - PowerShell | | |
 
 ---
 
