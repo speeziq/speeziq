@@ -1,4 +1,4 @@
-# Speeziq
+# Always Know > Speeziq
 
 `Ethical Hacker`
 
