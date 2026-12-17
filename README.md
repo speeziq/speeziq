@@ -1,6 +1,7 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:232a52&height=230&section=header&text=Speeziq&fontSize=72&fontColor=d6d4de&animation=fadeIn&fontAlignY=34&desc=Red%20Team%20Operator&descAlignY=70&descSize=22&descColor=948f9c" width="100%" alt="header"/>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=948F9C&center=true&vCenter=true&width=760&lines=%3E+whoami+%3E%3E+Red+Team+Operator;%3E+Active+Directory+%7C+Windows+%7C+Reverse+Engineering" alt="Typing SVG"/></a>
+<img src="assets/hdd.png" width="200" alt="hdd"/>
+<br/><br/>
+<b>Red Team Operator</b>
 </div>
 
 ---
