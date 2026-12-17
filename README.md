@@ -23,8 +23,8 @@ Reverse engineering is a supporting skill I use when needed.
 
 ## Tech Stack
 
-| **Languages** | **Technologies & Systems** |
-| -------------------------- | -------------------------- |
+| Languages | Technologies & Systems |
+|:---|:---|
 | C · C++ · C# | Linux · Windows |
 | Assembly · Go · Rust | Active Directory · IDA Pro |
 | Python · Bash · PowerShell | Ghidra · x64dbg |
