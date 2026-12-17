@@ -23,11 +23,11 @@ Reverse engineering is a supporting skill I use when needed.
 
 ## Tech Stack
 
-| **Programming Languages** | **Operating Systems** | **Tools & Platforms** |
+| **Programming Languages** | **Web Technologies** | **Systems & Tools** |
 |:---:|:---:|:---:|
-| C · C++ · C# | Linux | IDA Pro |
-| Assembly · Go · Rust | Windows | Active Directory |
-
+| C · C++ · C# | HTML · CSS | Linux · Windows |
+| Assembly · Go · Rust | JavaScript · TypeScript | Active Directory |
+| Python · Bash | PowerShell | IDA Pro |
 ---
 
 ## Links
