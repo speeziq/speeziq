@@ -40,7 +40,7 @@ Reverse engineering is a supporting skill I use when needed.
 
 ---
 
-> All engagements are performed under written authorization and an agreed scope.
+> What were you thinking about?
 
 ---
 
