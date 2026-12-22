@@ -32,10 +32,10 @@ I believe the best way to understand an operating system is to work beneath its 
 
 | Languages | Technologies |
 | :-- | :-- |
-| `C` `C++` `Assembly` `Rust` | Linux Kernel |
-| `Python` `Bash` | GCC · Clang · Make |
-| `Go` `JS` | GDB · QEMU · Git |
-| `C#` `Python` | Kbuild · Ghidra |
+| `C` · `C++` · `Assembly` | Linux Kernel · Kbuild |
+| `Rust` · `Go` | GCC · Clang · Make |
+| `Python` · `Bash` | GDB · QEMU · Ghidra |
+| `C#` · `JavaScript` | Git · Linux · x86_64 |
 
 ---
 
