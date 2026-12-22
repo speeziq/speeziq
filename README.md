@@ -34,8 +34,8 @@ I believe the best way to understand an operating system is to work beneath its 
 | :-- | :-- |
 | `C` `C++` `Assembly` `Rust` | Linux Kernel |
 | `Python` `Bash` | GCC · Clang · Make |
-| | GDB · QEMU · Git |
-| | Kbuild · Ghidra |
+| `Go` `JS` | GDB · QEMU · Git |
+| `C#` `Python` | Kbuild · Ghidra |
 
 ---
 
