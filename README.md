@@ -30,12 +30,12 @@ I believe the best way to understand an operating system is to work beneath its 
 
 ## Technical Stack
 
-| Languages                   | Technologies       |
-| :-------------------------- | :----------------- |
-| `C` `C++` `Assembly` `Rust` | Linux Kernel       |
-| `Python` `Bash`             | GCC · Clang · Make |
-|                             | GDB · QEMU · Git   |
-|                             | Kbuild · Ghidra    |
+| Languages | Technologies |
+| :-- | :-- |
+| `C` `C++` `Assembly` `Rust` | Linux Kernel |
+| `Python` `Bash` | GCC · Clang · Make |
+| | GDB · QEMU · Git |
+| | Kbuild · Ghidra |
 
 ---
 
@@ -50,16 +50,15 @@ flowchart TB
     C["System Call Interface"]
     D["Linux Kernel"]
 
+    A --> B --> C --> D
+
     D --> E["Process Scheduler"]
     D --> F["Memory Management"]
     D --> G["Virtual Filesystem (VFS)"]
     D --> H["Networking Stack"]
     D --> I["Device Drivers"]
 
-    J["Hardware"]
-    
-    A --> B --> C --> D
-    E --> J
+    E --> J["Hardware"]
     F --> J
     G --> J
     H --> J
@@ -89,33 +88,35 @@ Areas of interest and exploration:
 
 Exploring Linux internals through hands-on development, experimentation, and systems programming.
 
-| Project             | Description                             |
-| :------------------ | :-------------------------------------- |
-| Kernel Modules      | Loadable kernel module development      |
-| Systems Programming | Low-level C and Rust projects           |
-| Memory Management   | Exploring virtual memory and allocation |
-| Device Drivers      | Hardware and kernel interfaces          |
+| Project | Description |
+| :-- | :-- |
+| Kernel Modules | Loadable kernel module development |
+| Systems Programming | Low-level C and Rust projects |
+| Memory Management | Exploring virtual memory and allocation |
+| Device Drivers | Hardware and kernel interfaces |
 
 ---
 
 ## Development Environment
 
-| Component        | Environment   |
-| :--------------- | :------------ |
-| Operating System | Arch Linux    |
-| Architecture     | x86_64        |
-| Compiler         | GCC / Clang   |
-| Debugging        | GDB / QEMU    |
-| Build System     | Kbuild / Make |
-| Version Control  | Git           |
+| Component | Environment |
+| :-- | :-- |
+| Operating System | Arch Linux |
+| Architecture | x86_64 |
+| Compiler | GCC / Clang |
+| Debugging | GDB / QEMU |
+| Build System | Kbuild / Make |
+| Version Control | Git |
 
 ---
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=speeziq\&show_icons=true\&theme=github_dark\&hide_border=true\&count_private=true)" width="49%" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq\&layout=compact\&theme=github_dark\&hide_border=true)" width="41%" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&theme=github_dark&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=speeziq&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=speeziq\&theme=github-dark-blue\&hide_border=true)" width="75%" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=speeziq&theme=github-dark-blue&hide_border=true)
 
 ---
 
@@ -143,14 +144,10 @@ I'm interested in contributing to open-source systems software, exploring Linux 
 
 ## Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/speeziq](https://github.com/speeziq)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-speeziq-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-speeziq-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-speeziq-001B91?style=for-the-badge&logo=github&logoColor=white)](https://github.com/speeziq)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Closer to the hardware. Deeper into the system.\</b>
-\</p>
+<p align="center">
+  <i>Closer to the hardware. Deeper into the system.</i>
+</p>
