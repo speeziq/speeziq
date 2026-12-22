@@ -8,7 +8,7 @@
 
 I'm an ethical hacker. With written authorization, I simulate real attacks to show how well an organization can prevent, detect and respond to them, then I report my findings so defenders can improve.
 
-Reverse engineering and malware development help me understand how threats really work and let me build custom tooling for authorized engagements.
+Reverse engineering and malware development are part of that: they help me understand real threats and build the tools I need for an engagement.
 
 ---
 
@@ -17,7 +17,7 @@ Reverse engineering and malware development help me understand how threats reall
 - **Ethical Hacking:** authorized, real-world attack simulation
 - **Active Directory** and **Windows**
 - **Reverse Engineering** with IDA Pro
-- **Malware Development** for authorized engagements and research
+- **Malware Development:** writing malicious programs that bypass protections and evade detection, for authorized engagements and research
 - **Low-level programming**
 
 ---
@@ -36,7 +36,7 @@ Reverse engineering and malware development help me understand how threats reall
 
 ---
 
-> All work is performed with written authorization and within an agreed scope.
+> Who are you?
 
 ---
 
