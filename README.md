@@ -3,9 +3,9 @@
 `Ethical Hacker` · `Penetration Tester` · `Red Team Operator`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Ethical%20Hacking-001B91?style=flat-square" />
-  <img src="https://img.shields.io/badge/Specialty-Penetration%20Testing-001B91?style=flat-square" />
-  <img src="https://img.shields.io/badge-Research-Reverse%20Engineering-001B91?style=flat-square" />
+  <img src="https://img.shields.io/static/v1?label=Role&message=Ethical%20Hacker&color=001B91&style=flat-square" />
+  <img src="https://img.shields.io/static/v1?label=Specialty&message=Penetration%20Testing&color=001B91&style=flat-square" />
+  <img src="https://img.shields.io/static/v1?label=Research&message=Reverse%20Engineering&color=001B91&style=flat-square" />
 </p>
 
 ---
