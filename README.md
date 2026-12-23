@@ -1,30 +1,35 @@
 # Speeziq
 
-`Linux Kernel Engineer` · `Systems Programmer` · `Low-Level Developer`
+`Ethical Hacker` · `Penetration Tester` · `Red Team Operator`
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Ethical%20Hacking-001B91?style=flat-square" />
+  <img src="https://img.shields.io/badge/Specialty-Penetration%20Testing-001B91?style=flat-square" />
+  <img src="https://img.shields.io/badge-Research-Reverse%20Engineering-001B91?style=flat-square" />
+</p>
 
 ---
 
 ## About
 
-I'm a Linux Kernel Engineer focused on understanding, developing, and exploring the internals of the Linux operating system.
+I'm an ethical hacker interested in penetration testing, network security, red team operations, and reverse engineering.
 
-I work close to the hardware, exploring how the kernel manages memory, processes, scheduling, interrupts, and system resources.
+I focus on identifying security weaknesses, analyzing attack surfaces, and understanding how systems and applications can be compromised through authorized security testing.
 
-My interests lie in low-level programming, kernel architecture, operating system internals, and building efficient, reliable system-level software.
+My interests span web application security, network infrastructure, Active Directory environments, and low-level software analysis.
 
-I believe the best way to understand an operating system is to work beneath its abstractions.
+I enjoy exploring how systems work, understanding their weaknesses, and developing the technical skills needed to assess their security.
 
 ---
 
-## Focus
+## Specializations
 
-- **Linux Kernel Development:** Kernel internals, architecture, and subsystem development.
-- **Memory Management:** Virtual memory, paging, allocation, and memory optimization.
-- **Process Management:** Scheduling, context switching, and process lifecycle.
-- **Device Drivers:** Hardware interaction, driver architecture, and kernel interfaces.
-- **Operating Systems:** System calls, interrupts, synchronization, and concurrency.
-- **Low-Level Programming:** Assembly, hardware-level concepts, and systems programming.
-- **Kernel Debugging:** Tracing, performance analysis, and debugging kernel behavior.
+- **Web Penetration Testing:** Web application security, OWASP Top 10, authentication, authorization, and common web vulnerabilities.
+- **Network Penetration Testing:** Network reconnaissance, scanning, enumeration, and exploitation.
+- **Active Directory Penetration Testing:** Windows domain security, Kerberos, privilege escalation, and domain misconfigurations.
+- **Red Team Operations:** Adversary simulation, attack techniques, and security assessments.
+- **Network Security:** Network protocols, traffic analysis, infrastructure security, and network architecture.
+- **Reverse Engineering:** Binary analysis, disassembly, debugging, and software internals.
 
 ---
 
@@ -32,68 +37,98 @@ I believe the best way to understand an operating system is to work beneath its 
 
 | Languages | Technologies |
 | :-- | :-- |
-| `C` · `C++` · `Assembly` | Linux Kernel · Kbuild |
-| `Rust` · `Go` | GCC · Clang · Make |
-| `Python` · `Bash` | GDB · QEMU · Ghidra |
-| `C#` · `JavaScript` | Git · Linux · x86_64 |
+| `C` · `C++` · `Assembly` | Linux · Windows |
+| `Python` · `Bash` | Active Directory |
+| `C#` · `Go` · `Rust` | x86 · x64 |
+| `JavaScript` · `SQL` | Git · Docker |
 
 ---
 
-## Linux Kernel Architecture
+## Security Toolkit
 
-An overview of the major layers and components of the Linux operating system.
+| Category | Tools |
+| :-- | :-- |
+| Web Security | Burp Suite · OWASP ZAP |
+| Network Scanning | Nmap · Wireshark |
+| Web Enumeration | ffuf |
+| SQL Injection Testing | SQLmap |
+| Reverse Engineering | IDA Pro · Ghidra |
+| Debugging | GDB · x64dbg |
+| Windows Security | Sysinternals |
+| Network Analysis | Wireshark |
+
+---
+
+## Penetration Testing Methodology
+
+My approach to authorized penetration testing engagements.
 
 ```mermaid
-flowchart TB
-    A["User Applications"]
-    B["Libraries (glibc)"]
-    C["System Call Interface"]
-    D["Linux Kernel"]
+flowchart TD
+    A["01 · Planning & Authorization"]
+    B["02 · Reconnaissance"]
+    C["03 · Scanning & Enumeration"]
+    D["04 · Vulnerability Assessment"]
+    E["05 · Controlled Exploitation"]
+    F["06 · Impact Analysis"]
+    G["07 · Reporting & Remediation"]
 
-    A --> B --> C --> D
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
 
-    D --> E["Process Scheduler"]
-    D --> F["Memory Management"]
-    D --> G["Virtual Filesystem (VFS)"]
-    D --> H["Networking Stack"]
-    D --> I["Device Drivers"]
-
-    E --> J["Hardware"]
-    F --> J
-    G --> J
-    H --> J
-    I --> J
+    G --> H["Security Improvements"]
 ```
 
 ---
 
-## Kernel Internals
+## Web Application Security
 
-Areas of interest and exploration:
+Areas of interest:
 
-- Kernel Architecture
-- Memory Management (MM)
-- Process Scheduler
-- Virtual Filesystem (VFS)
-- System Calls
-- Interrupt Handling
-- Kernel Synchronization
-- Loadable Kernel Modules (LKM)
-- Linux Device Drivers
-- Kernel Networking
+- OWASP Top 10
+- SQL Injection
+- Cross-Site Scripting (XSS)
+- Server-Side Request Forgery (SSRF)
+- Broken Access Control
+- Authentication Vulnerabilities
+- Security Misconfigurations
+- API Security
+- Business Logic Vulnerabilities
 
 ---
 
-## Kernel Development Showcase
+## Network & Active Directory Security
 
-Exploring Linux internals through hands-on development, experimentation, and systems programming.
+Areas of interest:
 
-| Project | Description |
-| :-- | :-- |
-| Kernel Modules | Loadable kernel module development |
-| Systems Programming | Low-level C and Rust projects |
-| Memory Management | Exploring virtual memory and allocation |
-| Device Drivers | Hardware and kernel interfaces |
+- Network Reconnaissance
+- Port Scanning & Enumeration
+- Network Protocol Analysis
+- Windows Domain Architecture
+- Active Directory Enumeration
+- Kerberos Security
+- Privilege Escalation
+- Authentication & Authorization
+- Infrastructure Security
+
+---
+
+## Reverse Engineering
+
+Areas of interest:
+
+- Static & Dynamic Analysis
+- Assembly Language
+- Binary Analysis
+- Disassembly & Decompilation
+- Debugging
+- Executable Formats (PE / ELF)
+- Software Internals
+- x86 / x64 Architecture
 
 ---
 
@@ -101,53 +136,47 @@ Exploring Linux internals through hands-on development, experimentation, and sys
 
 | Component | Environment |
 | :-- | :-- |
-| Operating System | Arch Linux |
+| Primary OS | Arch Linux |
+| Secondary OS | Windows |
 | Architecture | x86_64 |
-| Compiler | GCC / Clang |
-| Debugging | GDB / QEMU |
-| Build System | Kbuild / Make |
+| Programming | C · C++ · Python |
+| Reverse Engineering | IDA Pro · Ghidra |
+| Debugging | GDB · x64dbg |
 | Version Control | Git |
 
 ---
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&theme=github_dark&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&theme=github_dark&hide_border=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&theme=github_dark&hide_border=true" width="41%" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=speeziq&theme=github-dark-blue&hide_border=true)
-
----
-
-## Engineering Philosophy
-
-> Understand the hardware. Understand the kernel. Understand what happens beneath the abstraction.
-
-I value clean code, technical depth, performance, reliability, and understanding how things work at their lowest level.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=speeziq&theme=github-dark-blue&hide_border=true" width="75%" />
+</p>
 
 ---
 
-## Projects & Contributions
+## Philosophy
 
-I'm interested in contributing to open-source systems software, exploring Linux kernel internals, and building low-level tools.
+> Understand the system. Find the weakness. Prove the impact.
 
-**Areas of contribution:**
+Curiosity, persistence, technical knowledge, and responsible security research.
 
-- Linux Kernel
-- Systems Programming
-- Kernel Modules
-- Device Drivers
-- Operating System Development
+All security testing is conducted within authorized environments.
 
 ---
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-speeziq-001B91?style=for-the-badge&logo=github&logoColor=white)](https://github.com/speeziq)
-
----
+<p align="center">
+  <a href="https://github.com/speeziq">
+    <img src="https://img.shields.io/badge/GitHub-speeziq-001B91?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 <p align="center">
-  <i>Closer to the hardware. Deeper into the system.</i>
+  <i>Think like an attacker. Test with permission. Build with knowledge.</i>
 </p>
