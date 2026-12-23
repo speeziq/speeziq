@@ -3,59 +3,61 @@
 `Ethical Hacker` · `Penetration Tester` · `Red Team Operator`
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=Role&message=Ethical%20Hacker&color=001B91&style=flat-square" />
-  <img src="https://img.shields.io/static/v1?label=Specialty&message=Penetration%20Testing&color=001B91&style=flat-square" />
-  <img src="https://img.shields.io/static/v1?label=Research&message=Reverse%20Engineering&color=001B91&style=flat-square" />
+  <img src="https://img.shields.io/static/v1?label=FOCUS&message=ETHICAL%20HACKING&color=001B91&style=flat-square" />
+  <img src="https://img.shields.io/static/v1?label=SPECIALTY&message=PENETRATION%20TESTING&color=001B91&style=flat-square" />
+  <img src="https://img.shields.io/static/v1?label=INTEREST&message=REVERSE%20ENGINEERING&color=001B91&style=flat-square" />
 </p>
 
 ---
 
 ## About
 
-I'm an ethical hacker interested in penetration testing, network security, red team operations, and reverse engineering.
+I'm an ethical hacker focused on penetration testing, network security, red team operations, and reverse engineering.
 
-I focus on identifying security weaknesses, analyzing attack surfaces, and understanding how systems and applications can be compromised through authorized security testing.
+I explore how systems and applications work, identify security weaknesses, and evaluate their security through authorized testing.
 
-My interests span web application security, network infrastructure, Active Directory environments, and low-level software analysis.
+My interests include web application security, network infrastructure, Active Directory environments, and low-level software analysis.
 
-I enjoy exploring how systems work, understanding their weaknesses, and developing the technical skills needed to assess their security.
+I enjoy understanding attack techniques, analyzing vulnerabilities, and continuously developing my technical skills.
 
 ---
 
 ## Specializations
 
-- **Web Penetration Testing:** Web application security, OWASP Top 10, authentication, authorization, and common web vulnerabilities.
+- **Web Penetration Testing:** Web application security, OWASP Top 10, authentication, authorization, and common vulnerabilities.
 - **Network Penetration Testing:** Network reconnaissance, scanning, enumeration, and exploitation.
-- **Active Directory Penetration Testing:** Windows domain security, Kerberos, privilege escalation, and domain misconfigurations.
+- **Active Directory:** Windows domain security, Kerberos, enumeration, and privilege escalation.
 - **Red Team Operations:** Adversary simulation, attack techniques, and security assessments.
-- **Network Security:** Network protocols, traffic analysis, infrastructure security, and network architecture.
+- **Network Security:** Network protocols, traffic analysis, and infrastructure security.
 - **Reverse Engineering:** Binary analysis, disassembly, debugging, and software internals.
 
 ---
 
 ## Technical Stack
 
-| Languages | Technologies |
-| :-- | :-- |
-| `C` · `C++` · `Assembly` | Linux · Windows |
-| `Python` · `Bash` | Active Directory |
-| `C#` · `Go` · `Rust` | x86 · x64 |
-| `JavaScript` · `SQL` | Git · Docker |
+- **C / C++**
+- **Python**
+- **C#**
+- **Go**
+- **Rust**
+- **Assembly**
+- **JavaScript**
+- **Bash**
+- **SQL**
 
 ---
 
 ## Security Toolkit
 
-| Category | Tools |
-| :-- | :-- |
-| Web Security | Burp Suite · OWASP ZAP |
-| Network Scanning | Nmap · Wireshark |
-| Web Enumeration | ffuf |
-| SQL Injection Testing | SQLmap |
-| Reverse Engineering | IDA Pro · Ghidra |
-| Debugging | GDB · x64dbg |
-| Windows Security | Sysinternals |
-| Network Analysis | Wireshark |
+- **Web Security:** Burp Suite, OWASP ZAP
+- **Network Security:** Nmap, Wireshark
+- **Web Enumeration:** ffuf
+- **Vulnerability Testing:** SQLmap
+- **Active Directory:** BloodHound
+- **Reverse Engineering:** IDA Pro, Ghidra
+- **Debugging:** GDB, x64dbg
+- **Windows Internals:** Sysinternals
+- **Password Auditing:** Hashcat, John the Ripper
 
 ---
 
@@ -64,33 +66,29 @@ I enjoy exploring how systems work, understanding their weaknesses, and developi
 My approach to authorized penetration testing engagements.
 
 ```mermaid
-flowchart TD
-    A["01 · Planning & Authorization"]
-    B["02 · Reconnaissance"]
-    C["03 · Scanning & Enumeration"]
-    D["04 · Vulnerability Assessment"]
-    E["05 · Controlled Exploitation"]
-    F["06 · Impact Analysis"]
-    G["07 · Reporting & Remediation"]
+flowchart LR
+    A["01<br/>Planning & Authorization"] --> B["02<br/>Reconnaissance"]
+    B --> C["03<br/>Scanning & Enumeration"]
+    C --> D["04<br/>Vulnerability Assessment"]
+    D --> E["05<br/>Controlled Exploitation"]
+    E --> F["06<br/>Impact Analysis"]
+    F --> G["07<br/>Reporting & Remediation"]
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-
-    G --> H["Security Improvements"]
+    style A fill:#001B91,color:#fff,stroke:#001B91
+    style B fill:#001B91,color:#fff,stroke:#001B91
+    style C fill:#001B91,color:#fff,stroke:#001B91
+    style D fill:#001B91,color:#fff,stroke:#001B91
+    style E fill:#001B91,color:#fff,stroke:#001B91
+    style F fill:#001B91,color:#fff,stroke:#001B91
+    style G fill:#001B91,color:#fff,stroke:#001B91
 ```
 
 ---
 
 ## Web Application Security
 
-Areas of interest:
-
 - OWASP Top 10
-- SQL Injection
+- SQL Injection (SQLi)
 - Cross-Site Scripting (XSS)
 - Server-Side Request Forgery (SSRF)
 - Broken Access Control
@@ -98,12 +96,11 @@ Areas of interest:
 - Security Misconfigurations
 - API Security
 - Business Logic Vulnerabilities
+- File Upload Vulnerabilities
 
 ---
 
 ## Network & Active Directory Security
-
-Areas of interest:
 
 - Network Reconnaissance
 - Port Scanning & Enumeration
@@ -119,14 +116,12 @@ Areas of interest:
 
 ## Reverse Engineering
 
-Areas of interest:
-
 - Static & Dynamic Analysis
 - Assembly Language
 - Binary Analysis
 - Disassembly & Decompilation
 - Debugging
-- Executable Formats (PE / ELF)
+- PE & ELF Formats
 - Software Internals
 - x86 / x64 Architecture
 
@@ -134,15 +129,13 @@ Areas of interest:
 
 ## Development Environment
 
-| Component | Environment |
-| :-- | :-- |
-| Primary OS | Arch Linux |
-| Secondary OS | Windows |
-| Architecture | x86_64 |
-| Programming | C · C++ · Python |
-| Reverse Engineering | IDA Pro · Ghidra |
-| Debugging | GDB · x64dbg |
-| Version Control | Git |
+- **Operating Systems:** Arch Linux, Windows
+- **Architecture:** x86_64, x64
+- **Editors:** VS Code, Neovim
+- **Virtualization:** VMware, QEMU
+- **Containers:** Docker
+- **Version Control:** Git
+- **Shell:** Bash
 
 ---
 
@@ -163,7 +156,7 @@ Areas of interest:
 
 > Understand the system. Find the weakness. Prove the impact.
 
-Curiosity, persistence, technical knowledge, and responsible security research.
+Curiosity. Persistence. Technical depth. Responsible research.
 
 All security testing is conducted within authorized environments.
 
@@ -178,5 +171,5 @@ All security testing is conducted within authorized environments.
 </p>
 
 <p align="center">
-  <i>Think like an attacker. Test with permission. Build with knowledge.</i>
+  <i>Think like an attacker. Test with permission.</i>
 </p>
