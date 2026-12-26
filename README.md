@@ -1,7 +1,9 @@
-<h1 align="center">Speeziq</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F4D&height=200&section=header&text=Speeziq&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Speeziq" />
+</p>
 
 <p align="center">
-  <b>Ethical Hacker · Penetration Tester · Red Team Operator</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FFFFFF&background=0B1F4D&center=true&vCenter=true&width=520&height=50&lines=Ethical+Hacker;Penetration+Tester;Red+Team+Operator;Reverse+Engineering" alt="Ethical Hacker, Penetration Tester, Red Team Operator" />
 </p>
 
 <p align="center">
@@ -9,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/speeziq"><img src="https://img.shields.io/badge/GitHub-speeziq-001B91?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/speeziq"><img src="https://img.shields.io/badge/GitHub-speeziq-0B1F4D?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -37,16 +39,16 @@ My main interests are **web application security**, **Active Directory**, **netw
 ## Languages
 
 <p>
-  <img src="https://img.shields.io/badge/C-001B91?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-001B91?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-001B91?style=flat-square" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-001B91?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-001B91?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Rust-001B91?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Assembly-001B91?style=flat-square" alt="Assembly" />
-  <img src="https://img.shields.io/badge/JavaScript-001B91?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Bash-001B91?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/SQL-001B91?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/C-0B1F4D?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-0B1F4D?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-0B1F4D?style=flat-square" alt="C#" />
+  <img src="https://img.shields.io/badge/Python-0B1F4D?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-0B1F4D?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-0B1F4D?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Assembly-0B1F4D?style=flat-square" alt="Assembly" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1F4D?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bash-0B1F4D?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/SQL-0B1F4D?style=flat-square" alt="SQL" />
 </p>
 
 ## Toolkit
@@ -65,6 +67,7 @@ My main interests are **web application security**, **Active Directory**, **netw
 ## Methodology
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0B1F4D','primaryTextColor':'#ffffff','primaryBorderColor':'#7aa2ff','lineColor':'#7aa2ff','clusterBkg':'#06122E','clusterBorder':'#0B1F4D','titleColor':'#ffffff'}}}%%
 flowchart TB
     subgraph P1 [Prepare]
         direction LR
@@ -91,16 +94,20 @@ Uncomment this section and add your real projects.
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&theme=github_dark&hide_border=true" width="49%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&theme=github_dark&hide_border=true" width="41%" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&bg_color=0B1F4D&title_color=ffffff&text_color=c9d6ff&icon_color=7aa2ff&hide_border=true" width="49%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&bg_color=0B1F4D&title_color=ffffff&text_color=c9d6ff&icon_color=7aa2ff&hide_border=true" width="41%" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=speeziq&theme=github-dark-blue&hide_border=true" width="75%" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=speeziq&background=0B1F4D&ring=7aa2ff&fire=7aa2ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d6ff&dates=c9d6ff&hide_border=true" width="75%" alt="GitHub streak" />
 </p>
 
 ---
 
 <p align="center">
   <i>Think like an attacker. Test with permission.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F4D&height=120&section=footer" width="100%" alt="" />
 </p>
