@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" width="620" alt="" /></p>
+<p align="center"><img src="assets/banner.svg" width="620" alt="" /></p>
 
 <p align="center"><img src="assets/about.svg" width="620" alt="" /></p>
 
