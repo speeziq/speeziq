@@ -1,175 +1,129 @@
-# Speeziq
-
-`Ethical Hacker` · `Penetration Tester` · `Red Team Operator`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000814,100:001B91&height=200&section=header&text=Speeziq&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Ethical%20Hacker%20%E2%80%A2%20Penetration%20Tester%20%E2%80%A2%20Red%20Team%20Operator&descSize=18&descAlignY=58" width="100%" alt="Speeziq: Ethical Hacker, Penetration Tester, Red Team Operator" />
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=FOCUS&message=ETHICAL%20HACKING&color=001B91&style=flat-square" />
-  <img src="https://img.shields.io/static/v1?label=SPECIALTY&message=PENETRATION%20TESTING&color=001B91&style=flat-square" />
-  <img src="https://img.shields.io/static/v1?label=INTEREST&message=REVERSE%20ENGINEERING&color=001B91&style=flat-square" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=3B6CFF&center=true&vCenter=true&width=600&lines=Understand+the+system.;Find+the+weakness.;Prove+the+impact." alt="Understand the system. Find the weakness. Prove the impact." />
+</p>
+
+<p align="center">
+  <a href="https://github.com/speeziq"><img src="https://img.shields.io/badge/GitHub-speeziq-001B91?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
 
-## About
+## 🧭 About Me
 
-I'm an ethical hacker focused on penetration testing, network security, red team operations, and reverse engineering.
+I’m an ethical hacker who enjoys taking systems apart to understand how they work, where they break, and how to make them stronger.
 
-I explore how systems and applications work, identify security weaknesses, and evaluate their security through authorized testing.
-
-My interests include web application security, network infrastructure, Active Directory environments, and low-level software analysis.
-
-I enjoy understanding attack techniques, analyzing vulnerabilities, and continuously developing my technical skills.
-
----
-
-## Specializations
-
-- **Web Penetration Testing:** Web application security, OWASP Top 10, authentication, authorization, and common vulnerabilities.
-- **Network Penetration Testing:** Network reconnaissance, scanning, enumeration, and exploitation.
-- **Active Directory:** Windows domain security, Kerberos, enumeration, and privilege escalation.
-- **Red Team Operations:** Adversary simulation, attack techniques, and security assessments.
-- **Network Security:** Network protocols, traffic analysis, and infrastructure security.
-- **Reverse Engineering:** Binary analysis, disassembly, debugging, and software internals.
+- 🎯 **Focus:** penetration testing and red team operations
+- 🔬 **Deep interest:** reverse engineering and low-level software analysis
+- 🏢 **Environments:** web applications, networks, and Active Directory
+- ⚖️ **Rule:** all testing is performed with explicit authorization
 
 ---
 
-## Technical Stack
+## ⚔️ Areas of Expertise
 
-- **C / C++**
-- **Python**
-- **C#**
-- **Go**
-- **Rust**
-- **Assembly**
-- **JavaScript**
-- **Bash**
-- **SQL**
+| Domain | What I Work On |
+|:--|:--|
+| 🌐 **Web & API Security** | OWASP Top 10, SQLi, XSS, SSRF, broken access control, authentication flaws, file uploads, business logic, misconfigurations |
+| 🛰️ **Network Security** | Reconnaissance, port scanning, enumeration, exploitation, protocol and traffic analysis, infrastructure security |
+| 🏰 **Active Directory** | Windows domain architecture, enumeration, Kerberos security, privilege escalation |
+| 🎭 **Red Teaming** | Adversary simulation, attack techniques, security assessments |
+| 🧬 **Reverse Engineering** | Static and dynamic analysis, disassembly, decompilation, debugging, PE and ELF formats, x86 / x64 |
 
 ---
 
-## Security Toolkit
+## 💻 Languages
 
-- **Web Security:** Burp Suite, OWASP ZAP
-- **Network Security:** Nmap, Wireshark
-- **Web Enumeration:** ffuf
-- **Vulnerability Testing:** SQLmap
-- **Active Directory:** BloodHound
-- **Reverse Engineering:** IDA Pro, Ghidra
-- **Debugging:** GDB, x64dbg
-- **Windows Internals:** Sysinternals
-- **Password Auditing:** Hashcat, John the Ripper
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=flat-square" alt="Assembly" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
+</p>
 
 ---
 
-## Penetration Testing Methodology
+## 🧰 Arsenal
 
-My approach to authorized penetration testing engagements.
+| Category | Tools |
+|:--|:--|
+| **Web** | `Burp Suite` `OWASP ZAP` `ffuf` `SQLmap` |
+| **Network** | `Nmap` `Wireshark` |
+| **Active Directory** | `BloodHound` |
+| **Reversing** | `IDA Pro` `Ghidra` |
+| **Debugging** | `GDB` `x64dbg` |
+| **Windows Internals** | `Sysinternals` |
+| **Password Auditing** | `Hashcat` `John the Ripper` |
+
+<details>
+<summary><b>🖥️ Lab & Development Environment</b></summary>
+<br />
+
+| | |
+|:--|:--|
+| **Operating Systems** | Arch Linux, Windows |
+| **Architectures** | x86, x86_64 |
+| **Editors** | Neovim, VS Code |
+| **Virtualization** | VMware, QEMU |
+| **Containers** | Docker |
+| **Version Control** | Git |
+| **Shell** | Bash |
+
+</details>
+
+---
+
+## 🗺️ Engagement Methodology
 
 ```mermaid
-flowchart LR
-    A["01<br/>Planning & Authorization"] --> B["02<br/>Reconnaissance"]
-    B --> C["03<br/>Scanning & Enumeration"]
-    C --> D["04<br/>Vulnerability Assessment"]
-    D --> E["05<br/>Controlled Exploitation"]
-    E --> F["06<br/>Impact Analysis"]
-    F --> G["07<br/>Reporting & Remediation"]
+flowchart TB
+    subgraph P1[" Prepare "]
+        direction LR
+        A["01 · Planning &<br/>Authorization"] --> B["02 · Reconnaissance"] --> C["03 · Scanning &<br/>Enumeration"]
+    end
+    subgraph P2[" Test "]
+        direction LR
+        D["04 · Vulnerability<br/>Assessment"] --> E["05 · Controlled<br/>Exploitation"]
+    end
+    subgraph P3[" Deliver "]
+        direction LR
+        F["06 · Impact<br/>Analysis"] --> G["07 · Reporting &<br/>Remediation"]
+    end
+    P1 --> P2 --> P3
 
-    style A fill:#001B91,color:#fff,stroke:#001B91
-    style B fill:#001B91,color:#fff,stroke:#001B91
-    style C fill:#001B91,color:#fff,stroke:#001B91
-    style D fill:#001B91,color:#fff,stroke:#001B91
-    style E fill:#001B91,color:#fff,stroke:#001B91
-    style F fill:#001B91,color:#fff,stroke:#001B91
-    style G fill:#001B91,color:#fff,stroke:#001B91
+    classDef step fill:#001B91,stroke:#3B6CFF,color:#fff
+    class A,B,C,D,E,F,G step
 ```
 
 ---
 
-## Web Application Security
-
-- OWASP Top 10
-- SQL Injection (SQLi)
-- Cross-Site Scripting (XSS)
-- Server-Side Request Forgery (SSRF)
-- Broken Access Control
-- Authentication Vulnerabilities
-- Security Misconfigurations
-- API Security
-- Business Logic Vulnerabilities
-- File Upload Vulnerabilities
-
----
-
-## Network & Active Directory Security
-
-- Network Reconnaissance
-- Port Scanning & Enumeration
-- Network Protocol Analysis
-- Windows Domain Architecture
-- Active Directory Enumeration
-- Kerberos Security
-- Privilege Escalation
-- Authentication & Authorization
-- Infrastructure Security
-
----
-
-## Reverse Engineering
-
-- Static & Dynamic Analysis
-- Assembly Language
-- Binary Analysis
-- Disassembly & Decompilation
-- Debugging
-- PE & ELF Formats
-- Software Internals
-- x86 / x64 Architecture
-
----
-
-## Development Environment
-
-- **Operating Systems:** Arch Linux, Windows
-- **Architecture:** x86_64, x64
-- **Editors:** VS Code, Neovim
-- **Virtualization:** VMware, QEMU
-- **Containers:** Docker
-- **Version Control:** Git
-- **Shell:** Bash
-
----
-
-## GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&theme=github_dark&hide_border=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&theme=github_dark&hide_border=true" width="41%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=speeziq&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=speeziq&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=speeziq&theme=github-dark-blue&hide_border=true" width="75%" />
+  <img src="https://streak-stats.demolab.com?user=speeziq&theme=github-dark-blue&hide_border=true" height="165" alt="Contribution streak" />
 </p>
 
 ---
 
-## Philosophy
-
-> Understand the system. Find the weakness. Prove the impact.
-
-Curiosity. Persistence. Technical depth. Responsible research.
-
-All security testing is conducted within authorized environments.
-
----
-
-## Connect
-
 <p align="center">
-  <a href="https://github.com/speeziq">
-    <img src="https://img.shields.io/badge/GitHub-speeziq-001B91?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
+  <b>Curiosity · Persistence · Technical Depth · Responsible Research</b><br />
   <i>Think like an attacker. Test with permission.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000814,100:001B91&height=100&section=footer" width="100%" alt="" />
 </p>
